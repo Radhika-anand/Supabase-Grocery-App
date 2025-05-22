@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		B23B68582DDEFF1200F44015 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B23B683F2DDEFF1000F44015 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B23B68462DDEFF1000F44015;
+			remoteInfo = "Supabase Grocery App";
+		};
+		B23B68622DDEFF1200F44015 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B23B683F2DDEFF1000F44015 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B23B68462DDEFF1000F44015;
+			remoteInfo = "Supabase Grocery App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B23B68472DDEFF1000F44015 /* Supabase Grocery App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Supabase Grocery App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B23B68572DDEFF1200F44015 /* Supabase Grocery AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Supabase Grocery AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B23B68612DDEFF1200F44015 /* Supabase Grocery AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Supabase Grocery AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B23B68492DDEFF1000F44015 /* Supabase Grocery App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Supabase Grocery App";
+			sourceTree = "<group>";
+		};
+		B23B685A2DDEFF1200F44015 /* Supabase Grocery AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Supabase Grocery AppTests";
+			sourceTree = "<group>";
+		};
+		B23B68642DDEFF1200F44015 /* Supabase Grocery AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Supabase Grocery AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B23B68442DDEFF1000F44015 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B23B68542DDEFF1200F44015 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B23B685E2DDEFF1200F44015 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B23B683E2DDEFF1000F44015 = {
+			isa = PBXGroup;
+			children = (
+				B23B68492DDEFF1000F44015 /* Supabase Grocery App */,
+				B23B685A2DDEFF1200F44015 /* Supabase Grocery AppTests */,
+				B23B68642DDEFF1200F44015 /* Supabase Grocery AppUITests */,
+				B23B68482DDEFF1000F44015 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B23B68482DDEFF1000F44015 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B23B68472DDEFF1000F44015 /* Supabase Grocery App.app */,
+				B23B68572DDEFF1200F44015 /* Supabase Grocery AppTests.xctest */,
+				B23B68612DDEFF1200F44015 /* Supabase Grocery AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B23B68462DDEFF1000F44015 /* Supabase Grocery App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B23B686B2DDEFF1200F44015 /* Build configuration list for PBXNativeTarget "Supabase Grocery App" */;
+			buildPhases = (
+				B23B68432DDEFF1000F44015 /* Sources */,
+				B23B68442DDEFF1000F44015 /* Frameworks */,
+				B23B68452DDEFF1000F44015 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B23B68492DDEFF1000F44015 /* Supabase Grocery App */,
+			);
+			name = "Supabase Grocery App";
+			packageProductDependencies = (
+			);
+			productName = "Supabase Grocery App";
+			productReference = B23B68472DDEFF1000F44015 /* Supabase Grocery App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B23B68562DDEFF1200F44015 /* Supabase Grocery AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B23B686E2DDEFF1200F44015 /* Build configuration list for PBXNativeTarget "Supabase Grocery AppTests" */;
+			buildPhases = (
+				B23B68532DDEFF1200F44015 /* Sources */,
+				B23B68542DDEFF1200F44015 /* Frameworks */,
+				B23B68552DDEFF1200F44015 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B23B68592DDEFF1200F44015 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B23B685A2DDEFF1200F44015 /* Supabase Grocery AppTests */,
+			);
+			name = "Supabase Grocery AppTests";
+			packageProductDependencies = (
+			);
+			productName = "Supabase Grocery AppTests";
+			productReference = B23B68572DDEFF1200F44015 /* Supabase Grocery AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B23B68602DDEFF1200F44015 /* Supabase Grocery AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B23B68712DDEFF1200F44015 /* Build configuration list for PBXNativeTarget "Supabase Grocery AppUITests" */;
+			buildPhases = (
+				B23B685D2DDEFF1200F44015 /* Sources */,
+				B23B685E2DDEFF1200F44015 /* Frameworks */,
+				B23B685F2DDEFF1200F44015 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B23B68632DDEFF1200F44015 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B23B68642DDEFF1200F44015 /* Supabase Grocery AppUITests */,
+			);
+			name = "Supabase Grocery AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "Supabase Grocery AppUITests";
+			productReference = B23B68612DDEFF1200F44015 /* Supabase Grocery AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B23B683F2DDEFF1000F44015 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					B23B68462DDEFF1000F44015 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					B23B68562DDEFF1200F44015 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B23B68462DDEFF1000F44015;
+					};
+					B23B68602DDEFF1200F44015 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B23B68462DDEFF1000F44015;
+					};
+				};
+			};
+			buildConfigurationList = B23B68422DDEFF1000F44015 /* Build configuration list for PBXProject "Supabase Grocery App" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B23B683E2DDEFF1000F44015;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B23B68482DDEFF1000F44015 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B23B68462DDEFF1000F44015 /* Supabase Grocery App */,
+				B23B68562DDEFF1200F44015 /* Supabase Grocery AppTests */,
+				B23B68602DDEFF1200F44015 /* Supabase Grocery AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B23B68452DDEFF1000F44015 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B23B68552DDEFF1200F44015 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B23B685F2DDEFF1200F44015 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B23B68432DDEFF1000F44015 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B23B68532DDEFF1200F44015 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B23B685D2DDEFF1200F44015 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B23B68592DDEFF1200F44015 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B23B68462DDEFF1000F44015 /* Supabase Grocery App */;
+			targetProxy = B23B68582DDEFF1200F44015 /* PBXContainerItemProxy */;
+		};
+		B23B68632DDEFF1200F44015 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B23B68462DDEFF1000F44015 /* Supabase Grocery App */;
+			targetProxy = B23B68622DDEFF1200F44015 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B23B68692DDEFF1200F44015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B23B686A2DDEFF1200F44015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B23B686C2DDEFF1200F44015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Supabase Grocery App/Preview Content\"";
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Test.Supabase-Grocery-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B23B686D2DDEFF1200F44015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Supabase Grocery App/Preview Content\"";
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Test.Supabase-Grocery-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B23B686F2DDEFF1200F44015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Test.Supabase-Grocery-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Supabase Grocery App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Supabase Grocery App";
+			};
+			name = Debug;
+		};
+		B23B68702DDEFF1200F44015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Test.Supabase-Grocery-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Supabase Grocery App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Supabase Grocery App";
+			};
+			name = Release;
+		};
+		B23B68722DDEFF1200F44015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Test.Supabase-Grocery-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Supabase Grocery App";
+			};
+			name = Debug;
+		};
+		B23B68732DDEFF1200F44015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Test.Supabase-Grocery-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Supabase Grocery App";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B23B68422DDEFF1000F44015 /* Build configuration list for PBXProject "Supabase Grocery App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B23B68692DDEFF1200F44015 /* Debug */,
+				B23B686A2DDEFF1200F44015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B23B686B2DDEFF1200F44015 /* Build configuration list for PBXNativeTarget "Supabase Grocery App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B23B686C2DDEFF1200F44015 /* Debug */,
+				B23B686D2DDEFF1200F44015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B23B686E2DDEFF1200F44015 /* Build configuration list for PBXNativeTarget "Supabase Grocery AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B23B686F2DDEFF1200F44015 /* Debug */,
+				B23B68702DDEFF1200F44015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B23B68712DDEFF1200F44015 /* Build configuration list for PBXNativeTarget "Supabase Grocery AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B23B68722DDEFF1200F44015 /* Debug */,
+				B23B68732DDEFF1200F44015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B23B683F2DDEFF1000F44015 /* Project object */;
+}
