@@ -1,0 +1,17 @@
+//
+//  SupabaseClient+Extensions.swift
+//  Supabase Grocery App
+//
+//  Created by Radhika Anand on 22/05/25.
+//
+
+import Foundation
+import Supabase
+
+extension SupabaseClient {
+    
+    static var development : SupabaseClient {
+        SupabaseClient(supabaseURL: URL(string: "https://nygpxlrwautqyrgomiyw.supabase.co")!, supabaseKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im55Z3B4bHJ3YXV0cXlyZ29taXl3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDY1MDM1NzUsImV4cCI6MjA2MjA3OTU3NX0.XB4MTsCAeCzRPmhuT4eL0ta6kVDPt-eku7XTM5w6ulo")
+    }
+    //Production in future
+}

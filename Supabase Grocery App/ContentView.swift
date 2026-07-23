@@ -6,19 +6,36 @@
 //
 
 import SwiftUI
+import Supabase
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+    
+    @Environment(\.supabaseClient) private var supabaseClient
+    @State private var budgets: [BudgetModel] = []
+    
+    private func fetchBudget() async {
+        do {
+            budgets = try await supabaseClient
+                .from("budgets")
+                .select()
+                .execute()
+                .value
+        } catch {
+            print(error)
         }
-        .padding()
+    }
+    
+    //Fetch data from supabase tables
+    var body: some View {
+        List(budgets) { budgets in
+            Text(budgets.name)
+        }.task {
+            await fetchBudget()
+        }
     }
 }
 
 #Preview {
     ContentView()
+        .environment(\.supabaseClient, .development)
 }
